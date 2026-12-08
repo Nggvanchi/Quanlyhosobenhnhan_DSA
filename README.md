@@ -4,7 +4,7 @@
 ## Danh sách thành viên nhóm và Vai trò
 
 | Họ và Tên | Phân công / Vai trò |
-| :--- | :---: | :--- |
+| :--- | :--- |
 | Mai Xuân Bình | Tra cứu hồ sơ, kiểm tra tính hợp lệ dữ liệu. |
 | Trần Ngọc Bền | Quản lý bệnh nhân ưu tiên, sắp xếp hàng đợi. |
 | Nguyễn Văn Chí | Quản lý và tìm kiếm lịch hẹn theo khoảng thời gian/trạng thái. |
