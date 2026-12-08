@@ -1,5 +1,6 @@
-# quanlyhosobenhnhan
-Đồ án cấu trúc dữ liệu và giải thuật - Hệ thống hàng đợi và hồ sơ bệnh nhân phòng khám
+# ĐỒ ÁN CẤU TRÚC DỮ LIỆU VÀ GIẢI THUẬT
+
+## HỆ THỐNG QUẢN LÝ HỒ SƠ BỆNH NHÂN
 
 ## Danh sách thành viên nhóm và Vai trò
 
